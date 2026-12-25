@@ -1,6 +1,6 @@
 {
   "manifest_version": 3,
-  "name": "AlgoZenith Problem Tracker",
+  "name": "Leetcode Problem Tracker",
   "version": "0.1",
   "author": "Mohan JP",
   "description": "A Chrome Extension that helps you create a To-Do list of AZ problems",
@@ -37,6 +37,6 @@
       "32": "assets/ext-icon.png"
     },
     "default_popup": "popup.html",
-    "default_title": "Algozenith todo problems"
+    "default_title": "Leetcode todo problems"
   }
 }
