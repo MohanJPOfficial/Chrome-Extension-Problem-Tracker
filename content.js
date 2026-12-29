@@ -68,10 +68,7 @@ function extractId(url) {
     return id;
 }
 
-function getCurrentBookmarks() {
-    return new Promise((resolve, reject) => {
-        chrome.storage.sync.get([PROBLEM_KEY], (results) => {
-            resolve(results[PROBLEM_KEY] || []);
-        });
-    });
+async function getCurrentBookmarks() {
+    const results = await chrome.storage.sync.get(PROBLEM_KEY);
+    return results[PROBLEM_KEY] ?? [];
 }
