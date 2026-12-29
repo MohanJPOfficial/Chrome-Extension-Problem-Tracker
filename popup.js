@@ -60,9 +60,22 @@ function setControlAttributes(src, handler, parentDiv) {
 }
 
 function onPlay(event) {
-
+    const url = event.target.parentNode.parentNode.getAttribute("url");
+    window.open(url, "_blank");
 }
 
 function onDelete(event) {
+    const bookmark = event.target.parentNode.parentNode;
+    const idToRemove = bookmark.getAttribute("bookmark-id");
+    bookmark.remove();
 
+    deleteFromStorage(idToRemove);
+}
+
+function deleteFromStorage(idToRemove) {
+    chrome.storage.sync.get([PROBLEM_KEY], (data) => {
+        const bookmarks = data[PROBLEM_KEY] || [];
+        const updatedBookmarks = bookmarks.filter((bookmark) => bookmark.id !== idToRemove);
+        chrome.storage.sync.set({PROBLEM_KEY: updatedBookmarks});
+    })
 }
