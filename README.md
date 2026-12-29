@@ -23,8 +23,6 @@ Chrome loads the extension directly from the project folder. No build step is re
 2. Open the extension from Chrome’s extensions menu to see **My Problems**.
 3. Use the controls beside each saved title. The first opens the problem in a new tab. The second removes it from the list.
 
-The popup may show broken images for these controls because the icon keys in [popup.js](popup.js) differ from the keys used to look them up.
-
 ## Development
 
 This Manifest V3 extension uses HTML, CSS, and JavaScript.

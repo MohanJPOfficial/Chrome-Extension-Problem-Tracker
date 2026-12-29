@@ -4,8 +4,8 @@ const PLAY_KEY = "PLAY";
 const DELETE_KEY = "DELETE";
 
 const assetsMap = {
-    PLAY_KEY: chrome.runtime.getURL('assets/play.png'),
-    DELETE_KEY: chrome.runtime.getURL('assets/delete.png')
+    [PLAY_KEY]: chrome.runtime.getURL('assets/play.png'),
+    [DELETE_KEY]: chrome.runtime.getURL('assets/delete.png')
 }
 
 const bookmarkSection = document.getElementById("bookmarks");
